@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-label="Emblema Yesenia Cárdenas - Psicología Profunda Integrativa">
+  <!-- Arco circular principal (abierto arriba para la luna) -->
+  <path d="M 43 16.5 A 46 46 0 1 0 77 16.5" stroke="#725B49" stroke-width="1.35" stroke-linecap="round"/>
+  
+  <!-- Segundo arco orgánico sutil (doble trazo lateral como en la imagen de referencia) -->
+  <path d="M 24 31 A 49 49 0 0 0 21 86" stroke="#725B49" stroke-width="0.85" stroke-linecap="round" opacity="0.55"/>
+  <path d="M 96 31 A 49 49 0 0 1 99 86" stroke="#725B49" stroke-width="0.85" stroke-linecap="round" opacity="0.55"/>
+
+  <!-- Luna creciente superior -->
+  <path d="M 62.5 8.5 A 6.5 6.5 0 1 1 54.5 16.5 A 5.2 5.2 0 1 0 62.5 8.5 Z" fill="#725B49"/>
+
+  <!-- Puntos sutiles de luz / constelación interior -->
+  <circle cx="34" cy="36" r="1.2" fill="#725B49" opacity="0.65"/>
+  <circle cx="86" cy="36" r="1.2" fill="#725B49" opacity="0.65"/>
+  <circle cx="26" cy="62" r="1.1" fill="#725B49" opacity="0.45"/>
+  <circle cx="94" cy="62" r="1.1" fill="#725B49" opacity="0.45"/>
+
+  <!-- Rama botánica central: tallo -->
+  <path d="M 60 104 C 60 86, 60 54, 60 28" stroke="#35352F" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- Hoja superior central -->
+  <path d="M 60 28 C 55 21, 56 15, 60 12 C 64 15, 65 21, 60 28 Z" fill="#A9AD99" fill-opacity="0.28" stroke="#35352F" stroke-width="1.25" stroke-linejoin="round"/>
+
+  <!-- Par de hojas superiores -->
+  <path d="M 60 44 C 52 42, 44 36, 43 29 C 50 29, 57 35, 60 44 Z" fill="#A9AD99" fill-opacity="0.22" stroke="#35352F" stroke-width="1.25" stroke-linejoin="round"/>
+  <path d="M 60 44 C 68 42, 76 36, 77 29 C 70 29, 63 35, 60 44 Z" fill="#A9AD99" fill-opacity="0.22" stroke="#35352F" stroke-width="1.25" stroke-linejoin="round"/>
+
+  <!-- Par de hojas medias-altas -->
+  <path d="M 60 61 C 50 58, 40 51, 38 43 C 47 43, 56 50, 60 61 Z" fill="#A9AD99" fill-opacity="0.28" stroke="#35352F" stroke-width="1.25" stroke-linejoin="round"/>
+  <path d="M 60 61 C 70 58, 80 51, 82 43 C 73 43, 64 50, 60 61 Z" fill="#A9AD99" fill-opacity="0.28" stroke="#35352F" stroke-width="1.25" stroke-linejoin="round"/>
+
+  <!-- Par de hojas medias-bajas -->
+  <path d="M 60 78 C 50 75, 41 68, 39 60 C 48 60, 56 67, 60 78 Z" fill="#A9AD99" fill-opacity="0.22" stroke="#35352F" stroke-width="1.25" stroke-linejoin="round"/>
+  <path d="M 60 78 C 70 75, 79 68, 81 60 C 72 60, 64 67, 60 78 Z" fill="#A9AD99" fill-opacity="0.22" stroke="#35352F" stroke-width="1.25" stroke-linejoin="round"/>
+
+  <!-- Par de hojas inferiores pequeñas -->
+  <path d="M 60 92 C 53 90, 47 85, 46 79 C 52 79, 57 84, 60 92 Z" fill="#A9AD99" fill-opacity="0.28" stroke="#35352F" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M 60 92 C 67 90, 73 85, 74 79 C 68 79, 63 84, 60 92 Z" fill="#A9AD99" fill-opacity="0.28" stroke="#35352F" stroke-width="1.2" stroke-linejoin="round"/>
+</svg>
